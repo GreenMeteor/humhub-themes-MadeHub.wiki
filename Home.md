@@ -1,1 +1,1 @@
-Welcome to the humhub-themes-MadeHub wiki!
+Welcome to the Humhub theme known as MadeHub, wiki pages!
