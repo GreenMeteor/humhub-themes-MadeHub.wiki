@@ -1,4 +1,4 @@
-[Dpwnload](https://github.com/Felli/humhub-themes-MadeHub/archive/dev.zip)
+[Download](https://github.com/Felli/humhub-themes-MadeHub/archive/dev.zip)
 
 [Pull Request](https://github.com/Felli/humhub-themes-MadeHub/pulls)
 
