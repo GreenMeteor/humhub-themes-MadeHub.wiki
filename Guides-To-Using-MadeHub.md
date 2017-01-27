@@ -15,6 +15,7 @@ This is also pretty easy to do, as you did in the above for menu, you'll need to
 
 >### Theme CSS/LESS/SASS/SCSS/STYL
 You don't have to use just any one Stylesheet for the theme to work, but it is recommended that you use at least both the CSS & LESS files, but if you delete the others then you MUST also delete them from the [head.php](https://github.com/Felli/humhub-themes-MadeHub/blob/dev/views/layouts/head.php) or your site may not work.
+
 > SASS/SCSS/STYL were removed with next update.
 
 _More will be added later..._
